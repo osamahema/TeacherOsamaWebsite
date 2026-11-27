@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F6F8"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/appTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="المعلم أسامة"
+            android:textColor="#173B4D"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="12dp" />
+
+        <TextView
+            android:id="@+id/welcomeText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="مرحبا بكم في تطبيق المعلم اسامة للعديد من الكورسات"
+            android:textColor="#176B72"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="15dp" />
+
+        <TextView
+            android:id="@+id/settingsTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="إعدادات التعلم"
+            android:textColor="#173B4D"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginTop="25dp" />
+
+        <TextView
+            android:id="@+id/languageLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="لغة التطبيق"
+            android:textColor="#333333"
+            android:textSize="17sp"
+            android:layout_marginTop="15dp" />
+
+        <RadioGroup
+            android:id="@+id/languageGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/englishOption"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="English" />
+
+            <RadioButton
+                android:id="@+id/arabicOption"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="عربي" />
+
+        </RadioGroup>
+
+        <TextView
+            android:id="@+id/sizeLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="حجم النص"
+            android:textColor="#333333"
+            android:textSize="17sp"
+            android:layout_marginTop="15dp" />
+
+        <RadioGroup
+            android:id="@+id/sizeGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <RadioButton
+                android:id="@+id/smallOption"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="صغير" />
+
+            <RadioButton
+                android:id="@+id/mediumOption"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="وسط" />
+
+            <RadioButton
+                android:id="@+id/largeOption"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="كبير" />
+
+        </RadioGroup>
+
+        <TextView
+            android:id="@+id/tipText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="نصيحة مبرمج: اذا كودك البرمجي اشتغل لا تلعب فيه"
+            android:textColor="#176B72"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:background="#E1EFEC"
+            android:padding="14dp"
+            android:layout_marginTop="22dp" />
+
+        <Button
+            android:id="@+id/saveButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="حفظ الإعدادات"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#176B72"
+            android:layout_marginTop="20dp" />
+
+        <TextView
+            android:id="@+id/statusText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textColor="#176B72"
+            android:gravity="center"
+            android:layout_marginTop="10dp" />
+
+        <TextView
+            android:id="@+id/studentName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="عمل الطالب أسامة إبراهيم وافي"
+            android:textColor="#173B4D"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:padding="16dp"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+
+</ScrollView>
