@@ -3,7 +3,7 @@
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F4F6F8"
+    android:background="#F3F0EC"
     android:fillViewport="true">
 
     <LinearLayout
@@ -17,7 +17,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="المعلم أسامة"
-            android:textColor="#173B4D"
+            android:textColor="#211A16"
             android:textSize="28sp"
             android:textStyle="bold"
             android:gravity="center"
@@ -28,7 +28,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="مرحبا بكم في تطبيق المعلم اسامة للعديد من الكورسات"
-            android:textColor="#176B72"
+            android:textColor="#795438"
             android:textSize="19sp"
             android:textStyle="bold"
             android:gravity="center"
@@ -39,7 +39,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="إعدادات التعلم"
-            android:textColor="#173B4D"
+            android:textColor="#211A16"
             android:textSize="22sp"
             android:textStyle="bold"
             android:layout_marginTop="25dp" />
@@ -49,7 +49,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="لغة التطبيق"
-            android:textColor="#333333"
+            android:textColor="#332820"
             android:textSize="17sp"
             android:layout_marginTop="15dp" />
 
@@ -63,13 +63,17 @@
                 android:id="@+id/englishOption"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="English" />
+                android:text="English"
+                android:buttonTint="#795438"
+                android:textColor="#211A16" />
 
             <RadioButton
                 android:id="@+id/arabicOption"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="عربي" />
+                android:text="عربي"
+                android:buttonTint="#795438"
+                android:textColor="#211A16" />
 
         </RadioGroup>
 
@@ -78,7 +82,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="حجم النص"
-            android:textColor="#333333"
+            android:textColor="#332820"
             android:textSize="17sp"
             android:layout_marginTop="15dp" />
 
@@ -92,19 +96,25 @@
                 android:id="@+id/smallOption"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="صغير" />
+                android:text="صغير"
+                android:buttonTint="#795438"
+                android:textColor="#211A16" />
 
             <RadioButton
                 android:id="@+id/mediumOption"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="وسط" />
+                android:text="وسط"
+                android:buttonTint="#795438"
+                android:textColor="#211A16" />
 
             <RadioButton
                 android:id="@+id/largeOption"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="كبير" />
+                android:text="كبير"
+                android:buttonTint="#795438"
+                android:textColor="#211A16" />
 
         </RadioGroup>
 
@@ -113,10 +123,10 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="نصيحة مبرمج: اذا كودك البرمجي اشتغل لا تلعب فيه"
-            android:textColor="#176B72"
+            android:textColor="#5B3C26"
             android:textStyle="bold"
             android:textSize="15sp"
-            android:background="#E1EFEC"
+            android:background="#E6D9CB"
             android:padding="14dp"
             android:layout_marginTop="22dp" />
 
@@ -126,7 +136,7 @@
             android:layout_height="wrap_content"
             android:text="حفظ الإعدادات"
             android:textColor="#FFFFFF"
-            android:backgroundTint="#176B72"
+            android:backgroundTint="#30231C"
             android:layout_marginTop="20dp" />
 
         <TextView
@@ -134,7 +144,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text=""
-            android:textColor="#176B72"
+            android:textColor="#795438"
             android:gravity="center"
             android:layout_marginTop="10dp" />
 
@@ -143,7 +153,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="عمل الطالب أسامة إبراهيم وافي"
-            android:textColor="#173B4D"
+            android:textColor="#211A16"
             android:textSize="15sp"
             android:textStyle="bold"
             android:gravity="center"
