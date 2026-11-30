@@ -1,5 +1,6 @@
 package com.example.learningapp;
 
+import android.content.Intent;
 import android.content.SharedPreferences;
 import android.os.Bundle;
 import android.view.View;
@@ -18,7 +19,7 @@ public class MainActivity extends AppCompatActivity {
     TextView settingsTitle, languageLabel, sizeLabel;
     TextView tipText, statusText, studentName;
 
-    Button saveButton;
+    Button saveButton, openPageButton;
 
     SharedPreferences preferences;
 
@@ -45,6 +46,7 @@ public class MainActivity extends AppCompatActivity {
         studentName = findViewById(R.id.studentName);
 
         saveButton = findViewById(R.id.saveButton);
+        openPageButton = findViewById(R.id.openPageButton);
 
         preferences = getSharedPreferences(
                 "StudySettings", MODE_PRIVATE);
@@ -52,6 +54,12 @@ public class MainActivity extends AppCompatActivity {
         loadPreferences();
 
         saveButton.setOnClickListener(v -> savePreferences());
+
+        openPageButton.setOnClickListener(v -> {
+            Intent intent = new Intent(MainActivity.this,
+                    SecondActivity.class);
+            startActivity(intent);
+        });
     }
 
     private void savePreferences() {
@@ -155,6 +163,7 @@ public class MainActivity extends AppCompatActivity {
                     "نصيحة مبرمج: اذا كودك البرمجي اشتغل لا تلعب فيه");
 
             saveButton.setText("حفظ الإعدادات");
+            openPageButton.setText("المحتوى التعليمي");
 
             studentName.setText("عمل الطالب أسامة إبراهيم وافي");
 
@@ -191,6 +200,7 @@ public class MainActivity extends AppCompatActivity {
                     "Programmer Tip: If your code works, don't mess with it.");
 
             saveButton.setText("Save Preferences");
+            openPageButton.setText("Educational Content");
 
             studentName.setText(
                     "Created by student Osama Ibrahim Wafi");
